@@ -17,3 +17,7 @@ Run locally with Node 22:
 MAKEFUN_OUTPUT_DIR=/tmp/out node --experimental-strip-types main.ts
 cat /tmp/out/entry.txt
 ```
+
+`main.ts` validates the line before writing — it must be a single non-empty
+line of at most 140 characters, otherwise it throws instead of writing an
+invalid entry.
